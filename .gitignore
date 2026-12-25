@@ -1,0 +1,4 @@
+out/
+.tmp-test/
+node_modules/
+*.log
